@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Obsidian (personal workspace state — recreated on open)
+.obsidian/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs are local history; keep them out of the public repo
+# (uncomment to exclude)
+# Logs/

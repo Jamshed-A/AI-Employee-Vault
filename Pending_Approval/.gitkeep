@@ -1,0 +1,3 @@
+# Tasks that need human approval wait here.
+# Atlas moves a task here (and stops) when a step is
+# sensitive — payments, deletes, sends — or when unsure.

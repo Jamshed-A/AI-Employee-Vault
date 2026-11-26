@@ -1,0 +1,3 @@
+# This folder holds active plan files.
+# Atlas creates one plan per task here (PLAN_[taskname].md),
+# then moves it to /Done when the task is complete.
